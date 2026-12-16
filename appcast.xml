@@ -3,6 +3,23 @@
     <channel>
         <title>ArenaDuel-NEW</title>
         <item>
+            <title>5.9</title>
+            <pubDate>Thu, 17 Dec 2026 09:07:51 +1100</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>5.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/ArenaDuel-5.9-36.md</sparkle:releaseNotesLink>
+            <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel-5.9-36.zip" length="5870372" type="application/octet-stream" sparkle:edSignature="45jzvE/AKw6jOi9xj7hGzwWHiO+KNTp22Qxwq7kqHSHK96KqogSGRTSaHvXee+0DZpDsyhuOgrCa0vRpDy99AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel36-35.delta" sparkle:deltaFrom="35" length="165262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/5dGRlfBhVayU0lslOkN0NPLu8ZktR+EQJjHedHIyWkQJ+kd2psJdfnCB8+PwVKzjdSANXMZNarGU3UpFuBbDA=="/>
+                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel36-34.delta" sparkle:deltaFrom="34" length="373446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tMIVrSZrYNskLMWXGH/4iN+/DH29VwY+g1imhihuBleGUXw4x+1f2FsOAPay2ba3fNNCUDsgxxZRRu24Y1SUDA=="/>
+                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel36-33.delta" sparkle:deltaFrom="33" length="417442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e6GhnD678mC5pEQyb//Fj71Wh9QpyrN/VPpP7bJYocnqaGNo3elfEM6sryMQxvYOx+WLQQeZqgBvteHE9Yh1Cg=="/>
+                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel36-32.delta" sparkle:deltaFrom="32" length="468906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IQ3f8O9FywZ2UcgSvX5HNlK515GA67knnIMsIxkKKMAn+9ttnzsLsvkZmjoTwG8+qaMQX8fSriS0URVzhapqDw=="/>
+                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel36-31.delta" sparkle:deltaFrom="31" length="626034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8AA+iXshLMSlRomot3H/EOH/jrpvUksDMomliLM918Z5s3xXUuGBe+uKtXFmM+hwnSduusFaaNcyVwDCvLIrCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>5.8</title>
             <pubDate>Tue, 15 Dec 2026 20:53:06 +1100</pubDate>
             <sparkle:version>35</sparkle:version>
@@ -34,23 +51,6 @@
                 <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel34-31.delta" sparkle:deltaFrom="31" length="547798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6zDU2ctLaxH/y4tOw5mk3WFW1Od9nyDfjTGiuzqrmk107Q4b2jsmVYUemlW9fGIyfD3uq9RDJHiulF69Qs2UAw=="/>
                 <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel34-30.delta" sparkle:deltaFrom="30" length="625718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OGYC8l8I8iiCIOSxDvPhfsS0hvNr21spHHRXzyyD3a3NtjHrHdkwI3tQsxA1RjoZYcGpKu8lyqfERRan553iDw=="/>
                 <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel34-29.delta" sparkle:deltaFrom="29" length="682210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SAWHMnbLMxWvbJJi6GJHBeZRUGaGQJ1hPUtqMoNOfbO2CrxMfgEz7Npum3MexdD6fJZv1j8FLLLKy/qDmxVEAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>5.6</title>
-            <pubDate>Sun, 13 Dec 2026 20:56:35 +1100</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>5.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink>https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/ArenaDuel-5.6-33.md</sparkle:releaseNotesLink>
-            <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel-5.6-33.zip" length="5759439" type="application/octet-stream" sparkle:edSignature="HlpeiEncC555Dobn6ZqsZwA+fXoANq3+rHTjVo+puZhGWHKwthfAqfEb/UM2AYw0V5iCAd8MBLigt3Ikdg5OCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel33-32.delta" sparkle:deltaFrom="32" length="291370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qY65bop7qWIHB937L+Z+IzOfbNzE43F8AAhvjT6N7kEC+1GNBK2Q61uQ8XWaP4eEVI4riiODi/y2E1erssf6Dw=="/>
-                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel33-31.delta" sparkle:deltaFrom="31" length="500546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mMHTU8NjsmpMHIbX1s1bfuY5JGKF3XtYX+K7NSphmT4EGk0w3XFHjmz9WjrxaACcGq6qTWmoTbfLjyryj+qaCg=="/>
-                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel33-30.delta" sparkle:deltaFrom="30" length="585022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pZyK30ElPMrC6qecGqy5B/2DbmYcGwYCLk8ehxGxiJeDuqh6h6KtmJPv/mAZbKr0HycfmvMyJioT0ohcNN2BDA=="/>
-                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel33-29.delta" sparkle:deltaFrom="29" length="634454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EiYVAgJpMWrxLl7FVy6zjSMLm2d+65uqe3ef4EB/l4Sglh+gE4+3wMeVI2HglvYQrCu4G99WBxdGwHZoeRy7Dg=="/>
-                <enclosure url="https://raw.githubusercontent.com/Ethan285902/arenaduel-updates/main/releases/ArenaDuel33-28.delta" sparkle:deltaFrom="28" length="644378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y2A3wO3hV7FBXBmkdW1U8n5huqRl9WKC/pDdcOaNHvrUldmjsTsxavWpLTrqoql0mX0wlbV1eqCrMYhfKXUFDw=="/>
             </sparkle:deltas>
         </item>
         <item>
